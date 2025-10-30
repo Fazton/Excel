@@ -1,0 +1,42 @@
+{
+    "name": "fazton/excel",
+    "description": "Elegant Excel reader/writer facade over PhpSpreadsheet with memory-optimized APIs and rich features.",
+    "type": "library",
+    "keywords": ["excel", "xlsx", "csv", "phpspreadsheet", "reader", "writer", "facade"],
+    "homepage": "https://github.com/fazton/excel",
+    "license": "MIT",
+    "authors": [
+        {"name": "Fazton", "role": "Maintainer"}
+    ],
+    "require": {
+        "php": "^8.0",
+        "phpoffice/phpspreadsheet": "^1.29 || ^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Fazton\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Fazton\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "scripts": {
+        "test": "phpunit -c phpunit.xml",
+        "coverage": "phpunit -c phpunit.xml --coverage-text"
+    },
+    "support": {
+        "issues": "https://github.com/fazton/excel/issues",
+        "source": "https://github.com/fazton/excel"
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
